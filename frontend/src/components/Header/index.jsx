@@ -4,7 +4,7 @@ import './style.css'
 export default function Header() {
     return (
         <header>
-            <h1>Rick and Morty API</h1>
+            <h1>PETSHOP</h1>
             <nav>
                 <Link to='/'>
                     <button>
@@ -12,6 +12,11 @@ export default function Header() {
                     </button>
                 </Link>
                 <Link to='/users'>
+                    <button>
+                        API
+                    </button>
+                </Link>
+                <Link to='/dogs'>
                     <button>
                         API
                     </button>
